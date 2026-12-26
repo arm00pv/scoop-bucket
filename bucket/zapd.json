@@ -1,12 +1,12 @@
 {
-  "version": "0.4.0",
+  "version": "0.6.0",
   "description": "Universal, training-agnostic, 100% lossless block-parallel speculative decoder + ctxir 5-Strata Context IR built natively in Blood",
   "homepage": "https://github.com/arm00pv/zapd",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/arm00pv/zapd/releases/download/v0.4.0/zapd-v0.4.0-windows-x86_64.zip",
-      "hash": "635af39ffea40ca53274ecb85972b1d96eec48171652b66de423ed9c367599a1"
+      "url": "https://github.com/arm00pv/zapd/releases/download/v0.6.0/zapd-v0.6.0-windows-x86_64.zip",
+      "hash": "dc96c292831132ea4596ff0e8310df48bd220ab9efb0729b17755075004a1404"
     }
   },
   "bin": [
