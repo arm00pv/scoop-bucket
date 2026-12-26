@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Universal Block-Parallel Speculative Decoder + ctxir 5-Strata Context IR + Auto-Healing Proxy (Native Blood)",
   "homepage": "https://github.com/arm00pv/zapd",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/arm00pv/zapd/releases/download/v1.0.0/zapd-v1.0.0-windows-x86_64.zip",
-      "hash": "8d37ba554e7647a1f26d68db8f6e8ffb01ca5cdf5c42a48de152b3fc8e8feb36"
+      "url": "https://github.com/arm00pv/zapd/releases/download/v1.1.0/zapd-v1.1.0-windows-x86_64.zip",
+      "hash": "88cbc43ba04489fca50cc604f885e54a417c7d83703682fdf3ad2e811761ef35"
     }
   },
   "bin": "zapd.exe",
