@@ -1,21 +1,21 @@
-{
-  "version": "1.2.0",
-  "description": "Universal Block-Parallel Speculative Decoder + ctxir 5-Strata Context IR + Auto-Healing Proxy (Native Blood)",
-  "homepage": "https://github.com/arm00pv/zapd",
-  "license": "Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/arm00pv/zapd/releases/download/v1.2.0/zapd-v1.2.0-windows-x86_64.zip",
-      "hash": "7aab91679732778f1a245e99bc6148c537fe0d9856c4b42f98ca79c808c93247"
-    }
-  },
-  "bin": "zapd.exe",
-  "checkver": "github",
-  "autoupdate": {
+﻿{
+    "version": "1.5.0",
+    "description": "Universal Block-Parallel Speculative Decoder, ctxir 5-Strata Compiler & Auto-Healing VaultIR Auto-RAG Proxy (Native Blood)",
+    "homepage": "https://github.com/arm00pv/zapd",
+    "license": "Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/arm00pv/zapd/releases/download/v$version/zapd-v$version-windows-x86_64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/arm00pv/zapd/releases/download/v1.5.0/zapd-v1.5.0-windows-x86_64.zip",
+            "hash": "6766f13e34bab33bd5170658eebc8c11a270a4bd49ddcaa9d52d80fa396f13a6"
+        }
+    },
+    "bin": "zapd.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/arm00pv/zapd/releases/download/v$version/zapd-v$version-windows-x86_64.zip"
+            }
+        }
     }
-  }
 }
