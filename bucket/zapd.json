@@ -1,12 +1,12 @@
-﻿{
-    "version": "1.5.2",
-    "description": "Universal Block-Parallel Speculative Decoder, ctxir 5-Strata Compiler & Guarded VaultIR+CageMCP Auto-RAG Proxy (Native Blood)",
+{
+    "version": "1.7.0",
+    "description": "ZapD: Universal Block-Parallel Speculative Decoder + 5-Pillar BloodStack Proxy (Native Blood)",
     "homepage": "https://github.com/arm00pv/zapd",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/zapd/releases/download/v1.5.2/zapd-v1.5.2-windows-x86_64.zip",
-            "hash": "93196e9a548d36def5528cc4ff027e13bdd8f03055752f1762f35c76f8220db9"
+            "url": "https://github.com/arm00pv/zapd/releases/download/v1.7.0/zapd-v1.7.0-windows-x86_64.zip",
+            "hash": "d49f83619be0cf46a128b5453f921c124d9ce556a1286b715dd7acdb0e2abdbd"
         }
     },
     "bin": "zapd.exe",
@@ -19,4 +19,3 @@
         }
     }
 }
-
