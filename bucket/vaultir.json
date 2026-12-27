@@ -1,12 +1,12 @@
 {
-  "version": "0.4.0",
-  "description": "Zero-Dependency Hybrid Vector (4x-Unrolled int8) + Okapi BM25 + Auto-Triple Temporal Graph-RAG + MRL Client + MCP Server (Native Blood)",
+  "version": "0.5.0",
+  "description": "Zero-Dependency Score-Calibrated Hybrid Vector (4x-Unrolled int8) + Okapi BM25 + Auto-Triple Temporal Graph-RAG + MRL + MCP Server (Native Blood)",
   "homepage": "https://github.com/arm00pv/vaultir",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/arm00pv/vaultir/releases/download/v0.4.0/vaultir-v0.4.0-windows-x86_64.zip",
-      "hash": "1c5215096d0b5dbb16deb243b3a3b776d9e2657b78329e99a0c91fc947fcbc2e"
+      "url": "https://github.com/arm00pv/vaultir/releases/download/v0.5.0/vaultir-v0.5.0-windows-x86_64.zip",
+      "hash": "76547dbbe0946f0ad54c66e9be76453eddb3dcfaba27aab7fefd461cec10a4ce"
     }
   },
   "bin": "vaultir.exe",
