@@ -1,12 +1,12 @@
 ﻿{
-    "version": "0.1.0",
-    "description": "1.58-bit Ternary Liquid-Delta State-Space (Tri-LDS) Non-Transformer AI Architecture, BPTT Trainer & Neural Lab (Native Blood)",
+    "version": "0.2.0",
+    "description": "Multi-Head 1.58-bit Ternary Liquid-Delta State-Space (Tri-LDS v2) Non-Transformer AI, BitNet STE QAT & Neural Lab (Native Blood)",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v0.1.0/pulsenet-v0.1.0-windows-x86_64.zip",
-            "hash": "4e3fd8db0e459219d66dd5029c31ce14b2de0532d8e96e8a4694863b7b772c45"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v0.2.0/pulsenet-v0.2.0-windows-x86_64.zip",
+            "hash": "72afc2f7cda36b29b1f04061f54e9a285acd44b417225c2343c1850f55e92fe7"
         }
     },
     "bin": "pulsenet.exe",
