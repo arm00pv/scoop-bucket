@@ -1,12 +1,12 @@
 {
-    "version": "1.1.0",
-    "description": "PulseNet: 5.5x Pure-Blood 1.58-bit Non-Transformer Specialist Family (MRL /v1/embeddings + /v1/chat/completions + Spectral FSQ)",
+    "version": "1.2.0",
+    "description": "PulseNet: 5.5x Pure-Blood 1.58-bit Non-Transformer Specialist Family (Dual-GPU BEIR MRL /v1/embeddings + Win32/NEON --serve Edge)",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.1.0/pulsenet-v1.1.0-windows-x86_64.zip",
-            "hash": "a70fcce178014d4c0ce606154f3f87d2d0a9cf1cfa7753e32fb6f79b1f74290d"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.2.0/pulsenet-v1.2.0-windows-x86_64.zip",
+            "hash": "aecbb90abc39113cc664d6004384c5a648c7a7df8608b1e83a2e6e76967096bd"
         }
     },
     "bin": "pulsenet.exe",
