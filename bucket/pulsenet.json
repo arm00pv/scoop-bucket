@@ -1,12 +1,12 @@
 {
-    "version": "0.9.0",
-    "description": "PulseNet: OpenAI-Compatible 1.58-bit Non-Transformer Specialist Family, ARM NEON & Static NPU/GPU ONNX",
+    "version": "1.0.0",
+    "description": "PulseNet: OpenAI-Compatible 1.58-bit Non-Transformer Specialist Family (/v1/chat/completions + /v1/embeddings + 8-Band Spectral FSQ)",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v0.9.0/pulsenet-v0.9.0-windows-x86_64.zip",
-            "hash": "44e4c30cbe391e0f290106deddff8ef34101c3b23f09b061b2b061fa52156163"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.0.0/pulsenet-v1.0.0-windows-x86_64.zip",
+            "hash": "f9727120b095c1c2feab9c2ec96c6ffb1cdc850ea899a51d4b7b58fe2288afd9"
         }
     },
     "bin": "pulsenet.exe",
