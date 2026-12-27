@@ -1,12 +1,12 @@
 {
-    "version": "0.7.0",
-    "description": "PulseNet: BloodTok Subword BPE + Hybrid 1.58-bit Liquid-Delta AI, Learned FSQ Codecs & Persistent .pstate",
+    "version": "0.8.0",
+    "description": "PulseNet: 1.58-bit Non-Transformer Specialist Family (Code, Vision, Audio), ARM NEON & Static NPU/GPU ONNX",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v0.7.0/pulsenet-v0.7.0-windows-x86_64.zip",
-            "hash": "8e269e767ee4b4fc09fb6b4a5f3fda10caeaa136bb0cdc1d788967cc93067f9c"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v0.8.0/pulsenet-v0.8.0-windows-x86_64.zip",
+            "hash": "92c92b9ed7c8c13843e3b77377c19497de8e170014324aba93ee6b2057eac2ec"
         }
     },
     "bin": "pulsenet.exe",
