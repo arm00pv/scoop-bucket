@@ -1,12 +1,12 @@
 {
-    "version": "0.6.0",
-    "description": "PulseNet: Hybrid 1.58-bit Liquid-Delta AI, Learned Neural FSQ Codecs & Persistent .pstate Online Memory",
+    "version": "0.7.0",
+    "description": "PulseNet: BloodTok Subword BPE + Hybrid 1.58-bit Liquid-Delta AI, Learned FSQ Codecs & Persistent .pstate",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v0.6.0/pulsenet-v0.6.0-windows-x86_64.zip",
-            "hash": "5c87e70a9d7df1f4d0e54ddd75e9050c9c7e5c7907f8aa701fb2449c54754139"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v0.7.0/pulsenet-v0.7.0-windows-x86_64.zip",
+            "hash": "8e269e767ee4b4fc09fb6b4a5f3fda10caeaa136bb0cdc1d788967cc93067f9c"
         }
     },
     "bin": "pulsenet.exe",
