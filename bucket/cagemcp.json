@@ -1,12 +1,12 @@
 ﻿{
-    "version": "0.1.0",
-    "description": "Capability-Verified MCP Tool Firewall, Zero-Regex Secret Redactor, Path Jail & BLAKE3 Audit Proxy (Native Blood)",
+    "version": "0.2.0",
+    "description": "Capability-Verified MCP Tool Firewall, Zero-Regex Secret Redactor, Path Jail, Upstream MCP Proxy & BLAKE3 .b3log Audit (Native Blood)",
     "homepage": "https://github.com/arm00pv/cagemcp",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/cagemcp/releases/download/v0.1.0/cagemcp-v0.1.0-windows-x86_64.zip",
-            "hash": "53e12558af1490e033be90b89d053d90b017a31bf90632d1b131fb1d096dd7c3"
+            "url": "https://github.com/arm00pv/cagemcp/releases/download/v0.2.0/cagemcp-v0.2.0-windows-x86_64.zip",
+            "hash": "2903845a6534dd41acc25238d2932bdd23bb6453e25371fa97ee1e9b6ef0bd9e"
         }
     },
     "bin": "cagemcp.exe",

@@ -1,12 +1,12 @@
 ﻿{
-    "version": "1.5.0",
-    "description": "Universal Block-Parallel Speculative Decoder, ctxir 5-Strata Compiler & Auto-Healing VaultIR Auto-RAG Proxy (Native Blood)",
+    "version": "1.5.2",
+    "description": "Universal Block-Parallel Speculative Decoder, ctxir 5-Strata Compiler & Guarded VaultIR+CageMCP Auto-RAG Proxy (Native Blood)",
     "homepage": "https://github.com/arm00pv/zapd",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/zapd/releases/download/v1.5.0/zapd-v1.5.0-windows-x86_64.zip",
-            "hash": "6766f13e34bab33bd5170658eebc8c11a270a4bd49ddcaa9d52d80fa396f13a6"
+            "url": "https://github.com/arm00pv/zapd/releases/download/v1.5.2/zapd-v1.5.2-windows-x86_64.zip",
+            "hash": "93196e9a548d36def5528cc4ff027e13bdd8f03055752f1762f35c76f8220db9"
         }
     },
     "bin": "zapd.exe",
