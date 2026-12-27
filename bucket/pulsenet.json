@@ -1,15 +1,18 @@
 {
-    "version": "1.2.0",
-    "description": "PulseNet: 5.5x Pure-Blood 1.58-bit Non-Transformer Specialist Family (Dual-GPU BEIR MRL /v1/embeddings + Win32/NEON --serve Edge)",
+    "version": "1.2.1",
+    "description": "PulseNet: 5.5x Pure-Blood 1.58-bit Non-Transformer Specialist Family + Bundled AVX2/NEON pulsenet-edge --serve Accelerator",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.2.0/pulsenet-v1.2.0-windows-x86_64.zip",
-            "hash": "aecbb90abc39113cc664d6004384c5a648c7a7df8608b1e83a2e6e76967096bd"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.2.1/pulsenet-v1.2.1-windows-x86_64.zip",
+            "hash": "eb70de1e06f00bb470d90cb795e6d237a67f5363fa3e06fce78f909dfb9ac016"
         }
     },
-    "bin": "pulsenet.exe",
+    "bin": [
+        "pulsenet.exe",
+        "pulsenet-edge.exe"
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
