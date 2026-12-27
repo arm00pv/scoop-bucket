@@ -1,12 +1,12 @@
 {
-    "version": "0.4.0",
-    "description": "PulseNet: Multimodal 1.58-bit Ternary Liquid-Delta Non-Transformer AI Architecture & Native Blood FSQ Codecs",
+    "version": "0.6.0",
+    "description": "PulseNet: Hybrid 1.58-bit Liquid-Delta AI, Learned Neural FSQ Codecs & Persistent .pstate Online Memory",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v0.4.0/pulsenet-v0.4.0-windows-x86_64.zip",
-            "hash": "b5892d2138418eff3e5b249172ab2c397477c021208f4ab8c0a466a9c7fba65a"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v0.6.0/pulsenet-v0.6.0-windows-x86_64.zip",
+            "hash": "5c87e70a9d7df1f4d0e54ddd75e9050c9c7e5c7907f8aa701fb2449c54754139"
         }
     },
     "bin": "pulsenet.exe",
