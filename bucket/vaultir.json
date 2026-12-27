@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "description": "Zero-Dependency Hybrid Vector (int8) + Okapi BM25 + Temporal Episodic Memory Engine + MCP Server (Native Blood)",
+  "homepage": "https://github.com/arm00pv/vaultir",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/arm00pv/vaultir/releases/download/v0.2.0/vaultir-v0.2.0-windows-x86_64.zip",
+      "hash": "b5be7cd3517f71a313087829da6a85c18be97799ae5e6fcaf89bbefd1c6c7c58"
+    }
+  },
+  "bin": "vaultir.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/arm00pv/vaultir/releases/download/v$version/vaultir-v$version-windows-x86_64.zip"
+      }
+    }
+  }
+}
