@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0",
-    "description": "PulseNet: OpenAI-Compatible 1.58-bit Non-Transformer Specialist Family (/v1/chat/completions + /v1/embeddings + 8-Band Spectral FSQ)",
+    "version": "1.1.0",
+    "description": "PulseNet: 5.5x Pure-Blood 1.58-bit Non-Transformer Specialist Family (MRL /v1/embeddings + /v1/chat/completions + Spectral FSQ)",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.0.0/pulsenet-v1.0.0-windows-x86_64.zip",
-            "hash": "f9727120b095c1c2feab9c2ec96c6ffb1cdc850ea899a51d4b7b58fe2288afd9"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.1.0/pulsenet-v1.1.0-windows-x86_64.zip",
+            "hash": "a70fcce178014d4c0ce606154f3f87d2d0a9cf1cfa7753e32fb6f79b1f74290d"
         }
     },
     "bin": "pulsenet.exe",
