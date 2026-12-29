@@ -1,12 +1,12 @@
 {
-    "version": "1.6.1",
-    "description": "PulseNet: Online TTT-GD + Pure-Blood INT8 .pnet v3 -> .onnx Converter + Bi-Pulse + 5.5x Pure-Blood 1.58-bit Non-Transformer Specialist Family + Bundled AVX2/NEON pulsenet-edge --serve",
+    "version": "1.6.2",
+    "description": "PulseNet: Bi-Head Tri-LDS v4 + Householder (-eig) + LoRA-TTT + 90/10 Mean+Max + Pure-Blood INT8 ONNX + Bundled AVX2/NEON pulsenet-edge",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.6.1/pulsenet-v1.6.1-windows-x86_64.zip",
-            "hash": "637af79cdeddbb05eade5bda98d063e757886221913edf6e92157bc4af801dd7"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.6.2/pulsenet-v1.6.2-windows-x86_64.zip",
+            "hash": "1d3091cae0baec118ef17e5ba23b965961ddd1bab66d741c30665e0a2a29e2d1"
         }
     },
     "bin": [
