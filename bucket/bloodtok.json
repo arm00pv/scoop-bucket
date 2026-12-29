@@ -1,12 +1,12 @@
 ﻿{
-    "version": "0.1.0",
-    "description": "Zero-Dependency Formally Verified Byte-Level BPE Tokenizer, Trainer, Tiktoken Loader & Token-Budget Chunker (Native Blood)",
+    "version": "0.3.0",
+    "description": "Zero-Dependency Formally Verified O(log P) Byte-Level BPE Tokenizer, 62x Faster Trainer, Tiktoken Loader & Token-Budget Chunker (Native Blood)",
     "homepage": "https://github.com/arm00pv/bloodtok",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/bloodtok/releases/download/v0.1.0/bloodtok-v0.1.0-windows-x86_64.zip",
-            "hash": "a50e193429f49ac0f48f26cbfa57527d2d58eaddee719e98b75209d4bf545a85"
+            "url": "https://github.com/arm00pv/bloodtok/releases/download/v0.3.0/bloodtok-v0.3.0-windows-x86_64.zip",
+            "hash": "9b1ba8bfb3f7da7f7fe40ec6ba114685c9d1dfa4f0d5c0f5336a56aaf51d1408"
         }
     },
     "bin": "bloodtok.exe",
