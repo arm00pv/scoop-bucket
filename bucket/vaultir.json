@@ -1,12 +1,12 @@
 {
-  "version": "0.6.1",
-  "description": "Zero-Dependency Neural-Priority Z-Score Hybrid (4x-Unrolled int8 + BM25) + 16-Chunk Batched MRL Indexer + Auto-Triple Temporal Graph-RAG + MCP Server (Native Blood)",
+  "version": "0.6.2",
+  "description": "Zero-Dependency Neural-Priority Z-Score Hybrid (4x-Unrolled int8 + BM25) + Configurable Batched MRL Indexer + Auto-Triple Temporal Graph-RAG + MCP Server (Native Blood)",
   "homepage": "https://github.com/arm00pv/vaultir",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/arm00pv/vaultir/releases/download/v0.6.1/vaultir-v0.6.1-windows-x86_64.zip",
-      "hash": "61285766ff80fee438273f51e5d0f775f9a9f08de3c2b4819503c9df27d6b77e"
+      "url": "https://github.com/arm00pv/vaultir/releases/download/v0.6.2/vaultir-v0.6.2-windows-x86_64.zip",
+      "hash": "e4e0c1a05e38f056ea3f1730d30dbf79e61ad239177b2a4d9bdca62683d60751"
     }
   },
   "bin": "vaultir.exe",
