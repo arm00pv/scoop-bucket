@@ -1,12 +1,12 @@
 {
-    "version": "1.7.1",
-    "description": "PulseNet: Bi-Head Tri-LDS v4 + Full-Sequence Single-Call ONNX Scan + Pure-Blood Vocab Transfer + Householder (-eig) + LoRA-TTT + 90/10 Mean+Max + AVX2/NEON pulsenet-edge",
+    "version": "1.7.2",
+    "description": "PulseNet: Bi-Head Tri-LDS v4 + Full-Sequence ONNX Scan + Batched Array MRL Embeddings + Vocab Transfer + O(1) BPE AVX2/NEON pulsenet-edge",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.7.1/pulsenet-v1.7.1-windows-x86_64.zip",
-            "hash": "b81b0475a04213805d1131fdcbe07ead5dbb0ec830bca61022bc6cd90b3ea096"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.7.2/pulsenet-v1.7.2-windows-x86_64.zip",
+            "hash": "031808cd53730cb9ff07a0a143481d376ef8b5309874eab99a5fd3e180fa22c3"
         }
     },
     "bin": [
