@@ -1,12 +1,12 @@
 {
-    "version": "1.7.2",
-    "description": "PulseNet: Bi-Head Tri-LDS v4 + Full-Sequence ONNX Scan + Batched Array MRL Embeddings + Vocab Transfer + O(1) BPE AVX2/NEON pulsenet-edge",
+    "version": "1.7.3",
+    "description": "PulseNet: Bi-Head Tri-LDS v4 + Pure-Blood depth-expand (L->2L) + ONNX Scan + Batched Array MRL Embeddings + Vocab Transfer + O(1) BPE AVX2/NEON pulsenet-edge",
     "homepage": "https://github.com/arm00pv/pulsenet",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.7.2/pulsenet-v1.7.2-windows-x86_64.zip",
-            "hash": "031808cd53730cb9ff07a0a143481d376ef8b5309874eab99a5fd3e180fa22c3"
+            "url": "https://github.com/arm00pv/pulsenet/releases/download/v1.7.3/pulsenet-v1.7.3-windows-x86_64.zip",
+            "hash": "557ecf660a646cd4055228aca1430e9f73167d3c9c0aaccffd0b62d7e3935593"
         }
     },
     "bin": [
